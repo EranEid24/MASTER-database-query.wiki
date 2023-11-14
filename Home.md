@@ -1,8 +1,8 @@
 
 #  lets get to know our customers!
-#  where are they from? where do we get the most orders?
+## where are they from? where do we get the most orders?
 
-
+****
 `SELECT  c.Country, `
 
 `COUNT(o.orderid) as ord_count`
