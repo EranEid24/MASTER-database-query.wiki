@@ -37,8 +37,6 @@
 
 `od.Quantity,`
 
-`p.UnitsInStock, `
-
 `od.UnitPrice * od.Quantity as order_value `
 
 `FROM [Order Details] od JOIN Products p `
@@ -52,6 +50,9 @@
 `Discontinued = 0`
 
 `)`
+
+<img width="262" alt="image" src="https://github.com/EranEid24/MASTER-database-query/assets/149265837/c4323e50-26ea-46fa-8860-6b09ef3523c5">
+
 
 ## -- (STEP 2) here is the table of top 10 customers with their info, ranked by urgency:
 
@@ -84,6 +85,8 @@
 `ON pr.ProductID = ord.ProductID `
 
  `) `
+
+<img width="159" alt="image" src="https://github.com/EranEid24/MASTER-database-query/assets/149265837/43a62b81-d88e-40b4-9dab-b80a07f556bd">
 
 
  -- (STEP 2) sum of total sells (crd.Total_Value), grouped by category:
@@ -213,7 +216,7 @@
 ### but when  we order it by product income, it is way more volatile.  
 
 
- # how do orders distibuted through time? 
+ # how do orders distributed through time? 
 
 `with new1 as`
 `(`
