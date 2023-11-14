@@ -221,14 +221,18 @@ GROUP BY order_date
 
 /*is there a correlation between employee's territories and orders amount? */
 
-;
-SELECT
-    et.EmployeeID,
-    COUNT(DISTINCT et.TerritoryID) AS territories,
-    COUNT(DISTINCT od.OrderID) AS orders
-FROM
-    EmployeeTerritories et
-JOIN
-    Orders od ON et.EmployeeID = od.EmployeeID
-GROUP BY
-    et.EmployeeID
+
+`SELECT`
+    `et.EmployeeID,`
+    `COUNT(DISTINCT et.TerritoryID) AS territories,`
+    `COUNT(DISTINCT od.OrderID) AS orders`
+`FROM`
+    `EmployeeTerritories et`
+`JOIN`
+    `Orders od ON et.EmployeeID = od.EmployeeID`
+`GROUP BY`
+    `et.EmployeeID`
+
+<img width="399" alt="image" src="https://github.com/EranEid24/MASTER-database-query/assets/149265837/d0131b78-e029-4939-ace8-2a97c6488fe5">
+
+there is no direct correlation between number of territories and orders amount. 
